@@ -12,16 +12,22 @@ O Lester é um aplicativo de conclusão de curso que busca reconhecer escritores
 - Atualizações em tempo real: alterações no perfil aparecem automaticamente, e os livros e capítulos são atualizados assim que publicados.
 - Ranking semanal: classificação dos livros mais lidos da semana. Os autores podem ser recompensados com o lançamento de seus livros em formato físico.
 - Planos: oferecem serviços como criação de capas e revisão ortográfica.
+- Tipos de conta: no cadastro, o usuário pode escolher ser leitor ou escritor, o que ajuda os usuários a se reconhecerem mais facilmente. É possível mudar o tipo de conta, e os dados e as informações não são perdidos caso o usuário volte ao tipo anterior.
 
 ## Tecnologias utilizadas
 - Flutter
 - Dart
-- [banco de dados ou outros serviços]
+- C++
+- HTML
+- Firebase
+- Canva e Figma para o design das telas
 
 ## Telas do aplicativo
 
-### Tela de login
-(arraste o print aqui)
+### Tela de cadastro 
+<img width="720" height="1600" alt="94f463e0-6ed6-4589-9efa-702992b8b3e8" src="https://github.com/user-attachments/assets/e08ad900-d9e0-42ff-a576-41abb7633848" />
+
+
 
 ### Tela inicial
 (arraste o print aqui)
