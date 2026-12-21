@@ -25,7 +25,8 @@ O Lester é um aplicativo de conclusão de curso que busca reconhecer escritores
 ## Telas do aplicativo
 
 ### Tela de cadastro 
-<img width="600" height="800" alt="94f463e0-6ed6-4589-9efa-702992b8b3e8" src="https://github.com/user-attachments/assets/e08ad900-d9e0-42ff-a576-41abb7633848" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/bac6705c-c5fa-4a46-9d1a-47edc1204052" />
+
 
 
 
